@@ -1,0 +1,6 @@
+gradio>=5.0,<7
+opencv-contrib-python>=4.9
+imageio-ffmpeg>=0.5
+scipy>=1.11
+pillow>=10
+numpy>=1.26
